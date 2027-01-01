@@ -193,7 +193,7 @@ By combining role-based dashboards, machine-health monitoring, maintenance workf
 
 B.E. Computer Science and Engineering
 
-GitHub: [@minhajparveen-2008](https://github.com/minhajparveen-2008)
+GitHub: [@minhajparveen-2008](https://github.com/minhajparveenh2008)
 
 ---
 
