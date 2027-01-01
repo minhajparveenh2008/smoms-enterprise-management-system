@@ -187,13 +187,7 @@ SMOMS aims to bridge the gap between manufacturing operations and maintenance ma
 
 By combining role-based dashboards, machine-health monitoring, maintenance workflows, and predictive analysis, the system provides a foundation for smarter and more efficient manufacturing operations.
 
-## 👩‍💻 Developed By
 
-**Minhaj Parveen H.**
-
-B.E. Computer Science and Engineering
-
-GitHub: [@minhajparveen-2008](https://github.com/minhajparveenh2008)
 
 ---
 
